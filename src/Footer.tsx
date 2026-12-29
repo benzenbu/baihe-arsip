@@ -1,0 +1,33 @@
+export function Footer() {
+  return (
+    <footer className="kaki">
+      <div className="kaki-dalam">
+        <div className="kaki-kisi">
+          <section>
+            <h2>Tentang Pustaka</h2>
+            <p>
+              Arsip Baihe menyimpan 251 halaman kanvas dalam 12 koleksi: komik, dasbor chart,
+              katalog manga, novel, dan daftar isi. Rak di beranda tertutup sampai diketuk.
+            </p>
+            <span className="kaki-bahasa">Bahasa Indonesia</span>
+          </section>
+          <section>
+            <h2>Situs Kita</h2>
+            <ul>
+              <li>
+                <a href="https://benzenbu.github.io/baihe-book/">Pustaka Baihe</a>
+              </li>
+              <li>
+                <a href="https://benzenbu.github.io/baihe-bingo/">Game Buku</a>
+              </li>
+              <li>
+                <a href="https://benzenbu.github.io/baihe-arsip/">Arsip Baihe</a>
+              </li>
+            </ul>
+          </section>
+        </div>
+        <div className="kaki-bawah">Arsip pribadi · tidak diindeks mesin pencari</div>
+      </div>
+    </footer>
+  );
+}
