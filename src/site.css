@@ -204,9 +204,7 @@ canvas {
   padding: 18px 16px 16px;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background:
-    radial-gradient(circle at 1px 1px, rgba(107, 142, 155, 0.18) 1px, transparent 0) 0 0 / 14px 14px,
-    linear-gradient(180deg, #f4f8f9, var(--paper));
+  background: linear-gradient(180deg, #f4f8f9, var(--paper));
 }
 
 .kicker {
@@ -444,9 +442,7 @@ canvas {
 }
 
 .motif-komik {
-  background:
-    radial-gradient(circle at 1px 1px, rgba(184, 163, 120, 0.28) 1px, transparent 0) 0 0 / 8px 8px,
-    #fffdf8;
+  background: #fffdf8;
   border-color: #e4d7bf;
 }
 
