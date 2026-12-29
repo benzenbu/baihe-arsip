@@ -6,8 +6,8 @@ export function Footer() {
           <section>
             <h2>Tentang Pustaka</h2>
             <p>
-              Arsip Baihe menyimpan 251 halaman kanvas dalam 12 koleksi: komik, dasbor chart,
-              katalog manga, novel, dan daftar isi. Rak di beranda tertutup sampai diketuk.
+              Arsip Baihe menyimpan 251 halaman dalam 12 koleksi: komik, dasbor chart, katalog
+              manga, novel, dan daftar isi. Rak di beranda tertutup sampai diketuk.
             </p>
             <span className="kaki-bahasa">Bahasa Indonesia</span>
           </section>
@@ -26,7 +26,9 @@ export function Footer() {
             </ul>
           </section>
         </div>
-        <div className="kaki-bawah">Arsip pribadi · tidak diindeks mesin pencari</div>
+        <div className="kaki-bawah">
+          <p>Arsip pribadi · tidak diindeks mesin pencari</p>
+        </div>
       </div>
     </footer>
   );
