@@ -18,10 +18,13 @@ export function Footer() {
                 <a href="https://benzenbu.github.io/baihe-book/">Pustaka Baihe</a>
               </li>
               <li>
-                <a href="https://benzenbu.github.io/baihe-bingo/">Game Buku</a>
+                <a href="https://benzenbu.github.io/baihe-arsip/">Arsip Baihe</a>
               </li>
               <li>
-                <a href="https://benzenbu.github.io/baihe-arsip/">Arsip Baihe</a>
+                <a href="https://benzenbu.github.io/baihe-bingo/">Baihe Bingo</a>
+              </li>
+              <li>
+                <a href="https://www.52shuku.net/gl/">52shuku.net (GL)</a>
               </li>
             </ul>
           </section>
